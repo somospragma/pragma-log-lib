@@ -1,3 +1,12 @@
+// The Quarkus Gradle plugin brings plexus-utils 4.0.2 (GHSA-6fmv-xxpf-w3cw) onto the build classpath.
+buildscript {
+    dependencies {
+        constraints {
+            classpath("org.codehaus.plexus:plexus-utils:4.0.3")
+        }
+    }
+}
+
 plugins {
     id("pragma.java-library")
     id("pragma.publishing")
