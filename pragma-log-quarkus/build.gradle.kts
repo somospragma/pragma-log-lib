@@ -2,7 +2,7 @@
 buildscript {
     dependencies {
         constraints {
-            classpath("org.codehaus.plexus:plexus-utils:4.0.3")
+            classpath("org.codehaus.plexus:plexus-utils:4.3.0")
         }
     }
 }
