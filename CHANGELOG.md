@@ -12,6 +12,7 @@ Cada release es un tag `vX.Y.Z` sobre la rama principal: el pipeline lo construy
 
 ### Agregado
 
+- Build: Dependabot propone cada lunes las actualizaciones de dependencias y de GitHub Actions.
 - Build: Gradle verifica el SHA-256 de cada dependencia y plugin contra `gradle/verification-metadata.xml`.
 
 ### Cambiado
