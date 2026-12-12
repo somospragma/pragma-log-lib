@@ -91,10 +91,12 @@ jobs:
           path: '**/build/reports/pmd/'
 
   # Reports to SonarCloud, like the other Pragma repos: it does not wait for the quality gate and nothing depends
-  # on it. Not on PRs from forks, which get no SONAR_TOKEN.
+  # on it. Not on PRs from forks or from Dependabot, which get no SONAR_TOKEN.
   sonar:
     name: SonarCloud
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login != 'dependabot[bot]')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

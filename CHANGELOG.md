@@ -12,12 +12,14 @@ Cada release es un tag `vX.Y.Z` sobre la rama principal: el pipeline lo construy
 
 ### Agregado
 
+- Build: Dependabot propone cada lunes las actualizaciones de dependencias y de GitHub Actions.
 - Build: Gradle verifica el SHA-256 de cada dependencia y plugin contra `gradle/verification-metadata.xml`.
 
 ### Cambiado
 
 - Build: la cobertura mínima por módulo sube de 75% a 80%, como el quality gate de SonarCloud, y la cobertura de los tests de `examples/quarkus` cuenta para los módulos de Quarkus.
 - Quarkus: el interceptor de `@LogEnrichment` y la captura de bodies reciben sus dependencias por constructor.
+- Dependencias: Quarkus 3.33.5. En el build: Gradle 9.9.4, PMD 7.30.0, plexus-utils 4.0.3 en el classpath del plugin de Quarkus, y en las pruebas de compatibilidad con Spring Boot 3 se suben Jackson 2, Netty, Log4j y Tomcat a versiones sin vulnerabilidades conocidas (Boot 3.5 ya no tiene releases open source).
 
 ### Corregido
 

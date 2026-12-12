@@ -47,6 +47,13 @@ dependencies {
     "boot3TestImplementation"(libs.spring.boot.starter.actuator)
     "boot3TestImplementation"(libs.micrometer.tracing.bridge.brave)
     "boot3TestRuntimeOnly"(libs.junit.launcher)
+    // Boot 3.5 no longer gets open-source releases, and its BOM pins versions with
+    // known vulnerabilities. These test-only platforms raise them to patched lines.
+    // Spring Framework 6.2 has no open-source fix: the classpath is test-only.
+    "boot3TestImplementation"(platform(libs.boot3test.jackson.bom))
+    "boot3TestImplementation"(platform(libs.boot3test.netty.bom))
+    "boot3TestImplementation"(platform(libs.boot3test.log4j.bom))
+    "boot3TestImplementation"(libs.boot3test.tomcat.embed.core)
 }
 
 val boot3TestTask = tasks.register<Test>("boot3Test") {

@@ -441,3 +441,5 @@ Gradle verifica el SHA-256 de cada dependencia y plugin contra `gradle/verificat
   :examples:quarkus:testNative -Dquarkus.native.enabled=true -Dquarkus.native.container-build=true -Dquarkus.package.jar.enabled=false
 ```
 
+Dependabot abre cada lunes PRs con las actualizaciones (`.github/dependabot.yml`). No puede regenerar este archivo, así que los PRs de Gradle fallan en la verificación hasta que alguien hace checkout de la rama, corre el comando de arriba y sube el `verification-metadata.xml` resultante. Las versiones mínimas que la librería soporta (Quarkus 3.33) y las de las pruebas de compatibilidad con Boot 3 solo reciben parches.
+
