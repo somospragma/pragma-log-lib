@@ -2,7 +2,7 @@
 
 Librería de logging estructurado para servicios Java de Pragma. Sigues usando SLF4J (`log.info(...)`) y la librería produce logs JSON homogéneos, enriquecidos y con datos sensibles enmascarados.
 
-> **Versión actual:** `1.0.1` en Maven Central (`co.com.pragma.logging`). Licencia [Apache 2.0](LICENSE).
+> **Versión actual:** `1.0.2` en Maven Central (`co.com.pragma.logging`). Licencia [Apache 2.0](LICENSE).
 > **Documentación completa:** [Pragma Hub](https://somospragma.github.io/backend-architecture-design-site-docs/artifacts/pragma-log/), con guías por framework y la referencia de todas las opciones.
 > Requerimientos y decisiones: [docs/relanzamiento](docs/relanzamiento/).
 
@@ -12,7 +12,7 @@ Solo la dependencia. No hace falta `logback-spring.xml`:
 
 ```kotlin
 dependencies {
-    implementation("co.com.pragma.logging:pragma-log-spring-boot-starter:1.0.1")
+    implementation("co.com.pragma.logging:pragma-log-spring-boot-starter:1.0.2")
 }
 ```
 
@@ -89,7 +89,7 @@ Solo la dependencia:
 
 ```kotlin
 dependencies {
-    implementation("co.com.pragma.logging:pragma-log-quarkus:1.0.1")
+    implementation("co.com.pragma.logging:pragma-log-quarkus:1.0.2")
 }
 ```
 
@@ -117,7 +117,7 @@ pragma.log.timestamp.zone=America/Bogota
 
 ```kotlin
 dependencies {
-    implementation("co.com.pragma.logging:pragma-log-logback:1.0.1")
+    implementation("co.com.pragma.logging:pragma-log-logback:1.0.2")
 }
 ```
 
