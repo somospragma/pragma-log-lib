@@ -15,6 +15,9 @@ updates:
       # Quarkus 3.33 LTS is the minimum the extension supports: only patches.
       - dependency-name: "io.quarkus*"
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # Jackson 3.2+ needs jackson-annotations 2.22+; Quarkus 3.33 ships 2.21.
+      - dependency-name: "tools.jackson:jackson-bom"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
       # The same BOM serves Boot 4 and the Boot 3 compatibility tests (spring-boot3).
       - dependency-name: "org.springframework.boot:spring-boot-dependencies"
         update-types: ["version-update:semver-major"]
